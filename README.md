@@ -146,6 +146,3 @@ Before deployment, verify that the required model file is included and that all 
 - Enhanced scan history and reporting.
 - Additional URL validation and security checks.
 
-Disclaimer:
-
-PhishLens is an educational project developed for phishing URL analysis. Its predictions should not be treated as a definitive security verdict. Always verify suspicious links using trusted security resources.
